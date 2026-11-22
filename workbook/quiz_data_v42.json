@@ -1,0 +1,3506 @@
+[
+ {
+  "kind": "unit1",
+  "seed": 2001,
+  "questions": [
+   {
+    "prompt": "What does 「いいえ」 mean?",
+    "choices": [
+     "I'm sorry; excuse me",
+     "please",
+     "well then (casual)",
+     "no"
+    ],
+    "answer": 3,
+    "word": "いいえ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “please”?",
+    "choices": [
+     "ください",
+     "どうも",
+     "大丈夫",
+     "いただきます"
+    ],
+    "answer": 0,
+    "word": "ください",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「いただきます」 mean?",
+    "choices": [
+     "hello; good day",
+     "good morning",
+     "(expression said before eating) thank you for the meal",
+     "no"
+    ],
+    "answer": 2,
+    "word": "いただきます",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「どうぞ」 mean?",
+    "choices": [
+     "(expression said after eating) thank you for the meal",
+     "please",
+     "hello; good day",
+     "I'm sorry; excuse me"
+    ],
+    "answer": 1,
+    "word": "どうぞ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “good-bye”?",
+    "choices": [
+     "いいえ",
+     "さようなら",
+     "はい",
+     "お願いします"
+    ],
+    "answer": 1,
+    "word": "さようなら",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「おはよう」 mean?",
+    "choices": [
+     "Thank you",
+     "pleased to meet you",
+     "good morning",
+     "please"
+    ],
+    "answer": 2,
+    "word": "おはよう",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「じゃ」 mean?",
+    "choices": [
+     "good evening",
+     "nice to meet you",
+     "hello; good day",
+     "well then (casual)"
+    ],
+    "answer": 3,
+    "word": "じゃ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “well…”?",
+    "choices": [
+     "さあ",
+     "いいえ",
+     "どうぞ",
+     "ごちそうさま"
+    ],
+    "answer": 0,
+    "word": "さあ",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「では」 mean?",
+    "choices": [
+     "good-bye",
+     "no",
+     "please",
+     "well then; in that case"
+    ],
+    "answer": 3,
+    "word": "では",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「こんにちは」 mean?",
+    "choices": [
+     "well then; in that case",
+     "yes",
+     "hello; good day",
+     "nice to meet you"
+    ],
+    "answer": 2,
+    "word": "こんにちは",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit2",
+  "seed": 2002,
+  "questions": [
+   {
+    "prompt": "What does 「友達」 mean?",
+    "choices": [
+     "friend",
+     "older brother",
+     "pupil",
+     "doctor"
+    ],
+    "answer": 0,
+    "word": "友達",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “everyone”?",
+    "choices": [
+     "自分",
+     "皆さん",
+     "姉",
+     "大人"
+    ],
+    "answer": 1,
+    "word": "皆さん",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「警官」?",
+    "choices": [
+     "おとうと",
+     "けいかん",
+     "おねえさん",
+     "あなた"
+    ],
+    "answer": 1,
+    "word": "警官",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「お兄さん」 mean?",
+    "choices": [
+     "older brother",
+     "police officer",
+     "name",
+     "wife"
+    ],
+    "answer": 0,
+    "word": "お兄さん",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “father”?",
+    "choices": [
+     "警官",
+     "方",
+     "お父さん",
+     "先生"
+    ],
+    "answer": 2,
+    "word": "お父さん",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「お祖父さん」?",
+    "choices": [
+     "ひとり",
+     "おとこ",
+     "ふたり",
+     "おじいさん"
+    ],
+    "answer": 3,
+    "word": "お祖父さん",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「伯母さん」 mean?",
+    "choices": [
+     "younger sister",
+     "one person",
+     "aunt",
+     "wife"
+    ],
+    "answer": 2,
+    "word": "伯母さん",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “teacher; doctor”?",
+    "choices": [
+     "外国人",
+     "先生",
+     "お父さん",
+     "友達"
+    ],
+    "answer": 1,
+    "word": "先生",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「二人」?",
+    "choices": [
+     "あなた",
+     "おおぜい",
+     "わたし",
+     "ふたり"
+    ],
+    "answer": 3,
+    "word": "二人",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「大勢」 mean?",
+    "choices": [
+     "many people",
+     "grandfather; elderly man",
+     "one person",
+     "name"
+    ],
+    "answer": 0,
+    "word": "大勢",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit3",
+  "seed": 2003,
+  "questions": [
+   {
+    "prompt": "What does 「零」 mean?",
+    "choices": [
+     "nine",
+     "seven",
+     "zero",
+     "two"
+    ],
+    "answer": 2,
+    "word": "零",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “hundred”?",
+    "choices": [
+     "半分",
+     "七",
+     "三つ",
+     "百"
+    ],
+    "answer": 3,
+    "word": "百",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「五」?",
+    "choices": [
+     "はたち",
+     "ご",
+     "ななつ",
+     "やっつ"
+    ],
+    "answer": 1,
+    "word": "五",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「六」 mean?",
+    "choices": [
+     "six",
+     "one",
+     "ten thousand",
+     "hundred"
+    ],
+    "answer": 0,
+    "word": "六",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “thousand”?",
+    "choices": [
+     "五つ",
+     "一つ",
+     "千",
+     "八"
+    ],
+    "answer": 2,
+    "word": "千",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「メートル」 mean?",
+    "choices": [
+     "five",
+     "half",
+     "hundred",
+     "meter"
+    ],
+    "answer": 3,
+    "word": "メートル",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「二十歳」 mean?",
+    "choices": [
+     "twenty years old",
+     "meter",
+     "seven",
+     "nine"
+    ],
+    "answer": 0,
+    "word": "二十歳",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “six”?",
+    "choices": [
+     "八",
+     "六つ",
+     "グラム",
+     "一つ"
+    ],
+    "answer": 1,
+    "word": "六つ",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「十」?",
+    "choices": [
+     "はん",
+     "じゅう",
+     "はんぶん",
+     "はち"
+    ],
+    "answer": 1,
+    "word": "十",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「いくつ」 mean?",
+    "choices": [
+     "ten",
+     "seven",
+     "two",
+     "how many?; how old?"
+    ],
+    "answer": 3,
+    "word": "いくつ",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit4",
+  "seed": 2004,
+  "questions": [
+   {
+    "prompt": "What does 「時間」 mean?",
+    "choices": [
+     "now",
+     "the ninth day; nine days",
+     "time",
+     "today"
+    ],
+    "answer": 2,
+    "word": "時間",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “the fifth day; five days”?",
+    "choices": [
+     "五日",
+     "来年",
+     "火曜日",
+     "夜"
+    ],
+    "answer": 0,
+    "word": "五日",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「毎週」?",
+    "choices": [
+     "まいしゅう",
+     "なのか",
+     "おととし",
+     "ここのか"
+    ],
+    "answer": 0,
+    "word": "毎週",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「二十日」 mean?",
+    "choices": [
+     "evening",
+     "the twentieth day; twenty days",
+     "one month",
+     "year"
+    ],
+    "answer": 1,
+    "word": "二十日",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “Saturday”?",
+    "choices": [
+     "朝",
+     "午前",
+     "一日",
+     "土曜日"
+    ],
+    "answer": 3,
+    "word": "土曜日",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「毎朝」?",
+    "choices": [
+     "よっか",
+     "ひる",
+     "まいあさ",
+     "ここのか"
+    ],
+    "answer": 2,
+    "word": "毎朝",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「昼」 mean?",
+    "choices": [
+     "midday; noon",
+     "the eighth day; eight days",
+     "the seventh day; seven days",
+     "the ninth day; nine days"
+    ],
+    "answer": 0,
+    "word": "昼",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “the tenth day; ten days”?",
+    "choices": [
+     "午後",
+     "昨日",
+     "十日",
+     "昨夜"
+    ],
+    "answer": 2,
+    "word": "十日",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「晩」?",
+    "choices": [
+     "よっか",
+     "とし",
+     "むいか",
+     "ばん"
+    ],
+    "answer": 3,
+    "word": "晩",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「今日」 mean?",
+    "choices": [
+     "the seventh day; seven days",
+     "today",
+     "this week",
+     "next month"
+    ],
+    "answer": 1,
+    "word": "今日",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit5",
+  "seed": 2005,
+  "questions": [
+   {
+    "prompt": "What does 「はし」 mean?",
+    "choices": [
+     "chopsticks",
+     "milk",
+     "salt",
+     "coffee shop"
+    ],
+    "answer": 0,
+    "word": "はし",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “rice bowl”?",
+    "choices": [
+     "食堂",
+     "ナイフ",
+     "紅茶",
+     "ちゃわん"
+    ],
+    "answer": 3,
+    "word": "ちゃわん",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「昼御飯」?",
+    "choices": [
+     "フォーク",
+     "おさけ",
+     "ひるごはん",
+     "あさごはん"
+    ],
+    "answer": 2,
+    "word": "昼御飯",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「鶏肉」 mean?",
+    "choices": [
+     "rice bowl",
+     "chicken",
+     "beef",
+     "lunch"
+    ],
+    "answer": 1,
+    "word": "鶏肉",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “pork”?",
+    "choices": [
+     "夕飯",
+     "料理",
+     "豚肉",
+     "ちゃわん"
+    ],
+    "answer": 2,
+    "word": "豚肉",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「塩」?",
+    "choices": [
+     "ばんごはん",
+     "しお",
+     "ゆうはん",
+     "ごはん"
+    ],
+    "answer": 1,
+    "word": "塩",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「スプーン」 mean?",
+    "choices": [
+     "spoon",
+     "fruit",
+     "green tea",
+     "glass"
+    ],
+    "answer": 0,
+    "word": "スプーン",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “milk”?",
+    "choices": [
+     "ナイフ",
+     "お酒",
+     "果物",
+     "牛乳"
+    ],
+    "answer": 3,
+    "word": "牛乳",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「バター」 mean?",
+    "choices": [
+     "butter",
+     "dinner",
+     "vegetable",
+     "spoon"
+    ],
+    "answer": 0,
+    "word": "バター",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「カップ」 mean?",
+    "choices": [
+     "chicken",
+     "pork",
+     "alcohol; sake",
+     "cup"
+    ],
+    "answer": 3,
+    "word": "カップ",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "review5",
+  "seed": 4005,
+  "questions": [
+   {
+    "prompt": "Which word means “chicken”?",
+    "choices": [
+     "朝",
+     "警官",
+     "鶏肉",
+     "午後"
+    ],
+    "answer": 2,
+    "word": "鶏肉",
+    "mode": "b"
+   },
+   {
+    "prompt": "Which word means “all right”?",
+    "choices": [
+     "時間",
+     "大丈夫",
+     "おばあさん",
+     "お菓子"
+    ],
+    "answer": 1,
+    "word": "大丈夫",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「後」?",
+    "choices": [
+     "ことし",
+     "じかん",
+     "あと",
+     "フォーク"
+    ],
+    "answer": 2,
+    "word": "後",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「番号」 mean?",
+    "choices": [
+     "number",
+     "alcohol; sake",
+     "older sister",
+     "zero"
+    ],
+    "answer": 0,
+    "word": "番号",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “last month”?",
+    "choices": [
+     "八",
+     "今朝",
+     "料理",
+     "先月"
+    ],
+    "answer": 3,
+    "word": "先月",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「友達」?",
+    "choices": [
+     "けさ",
+     "ともだち",
+     "ゼロ",
+     "パン"
+    ],
+    "answer": 1,
+    "word": "友達",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「どうも」 mean?",
+    "choices": [
+     "thanks",
+     "six",
+     "chopsticks",
+     "half"
+    ],
+    "answer": 0,
+    "word": "どうも",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「先生」 mean?",
+    "choices": [
+     "all right",
+     "teacher; doctor",
+     "year before last",
+     "two"
+    ],
+    "answer": 1,
+    "word": "先生",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「ください」 mean?",
+    "choices": [
+     "every morning",
+     "cooking; cuisine",
+     "please",
+     "chicken"
+    ],
+    "answer": 2,
+    "word": "ください",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「しょうゆ」 mean?",
+    "choices": [
+     "beginning",
+     "today",
+     "nine",
+     "soy sauce"
+    ],
+    "answer": 3,
+    "word": "しょうゆ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “the twentieth day; twenty days”?",
+    "choices": [
+     "再来年",
+     "伯母さん",
+     "すみません",
+     "二十日"
+    ],
+    "answer": 3,
+    "word": "二十日",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「二つ」?",
+    "choices": [
+     "ふたつ",
+     "しょくどう",
+     "いち",
+     "はち"
+    ],
+    "answer": 0,
+    "word": "二つ",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「火曜日」 mean?",
+    "choices": [
+     "dinner",
+     "half",
+     "Tuesday",
+     "year after next"
+    ],
+    "answer": 2,
+    "word": "火曜日",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “well then (casual)”?",
+    "choices": [
+     "九",
+     "じゃ",
+     "お皿",
+     "毎年"
+    ],
+    "answer": 1,
+    "word": "じゃ",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「午後」?",
+    "choices": [
+     "なまえ",
+     "ことし",
+     "まえ",
+     "ごご"
+    ],
+    "answer": 3,
+    "word": "午後",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「みんな」 mean?",
+    "choices": [
+     "how many?; how old?",
+     "half",
+     "everyone",
+     "five"
+    ],
+    "answer": 2,
+    "word": "みんな",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “bread”?",
+    "choices": [
+     "パン",
+     "肉",
+     "ちゃわん",
+     "男"
+    ],
+    "answer": 0,
+    "word": "パン",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「初め」?",
+    "choices": [
+     "しょくどう",
+     "はじめ",
+     "おとうと",
+     "バター"
+    ],
+    "answer": 1,
+    "word": "初め",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「飴」 mean?",
+    "choices": [
+     "the eighth day; eight days",
+     "candy",
+     "adult",
+     "cup"
+    ],
+    "answer": 1,
+    "word": "飴",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “midday; noon”?",
+    "choices": [
+     "奥さん",
+     "九日",
+     "名前",
+     "昼"
+    ],
+    "answer": 3,
+    "word": "昼",
+    "mode": "b"
+   }
+  ]
+ },
+ {
+  "kind": "unit6",
+  "seed": 2006,
+  "questions": [
+   {
+    "prompt": "What does 「背」 mean?",
+    "choices": [
+     "foot; leg",
+     "medicine",
+     "back; height",
+     "cold"
+    ],
+    "answer": 2,
+    "word": "背",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “head”?",
+    "choices": [
+     "頭",
+     "病気",
+     "鼻",
+     "風邪"
+    ],
+    "answer": 0,
+    "word": "頭",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「口」?",
+    "choices": [
+     "つかれる",
+     "くち",
+     "いたい",
+     "め"
+    ],
+    "answer": 1,
+    "word": "口",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「歯」 mean?",
+    "choices": [
+     "mouth",
+     "hand",
+     "voice",
+     "tooth"
+    ],
+    "answer": 3,
+    "word": "歯",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “foot; leg”?",
+    "choices": [
+     "足",
+     "痛い",
+     "風邪",
+     "口"
+    ],
+    "answer": 0,
+    "word": "足",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「おなか」 mean?",
+    "choices": [
+     "foot; leg",
+     "hospital",
+     "stomach",
+     "medicine"
+    ],
+    "answer": 2,
+    "word": "おなか",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「声」 mean?",
+    "choices": [
+     "ear",
+     "voice",
+     "strong; durable",
+     "hospital"
+    ],
+    "answer": 1,
+    "word": "声",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “body”?",
+    "choices": [
+     "おなか",
+     "声",
+     "体",
+     "耳"
+    ],
+    "answer": 2,
+    "word": "体",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「丈夫」?",
+    "choices": [
+     "じょうぶ",
+     "あたま",
+     "びょうき",
+     "かぜ"
+    ],
+    "answer": 0,
+    "word": "丈夫",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「鼻」 mean?",
+    "choices": [
+     "voice",
+     "hospital",
+     "tooth",
+     "nose"
+    ],
+    "answer": 3,
+    "word": "鼻",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit7",
+  "seed": 2007,
+  "questions": [
+   {
+    "prompt": "What does 「いす」 mean?",
+    "choices": [
+     "chair",
+     "table",
+     "heater",
+     "radio cassette player"
+    ],
+    "answer": 0,
+    "word": "いす",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “bookshelf”?",
+    "choices": [
+     "ストーブ",
+     "本棚",
+     "テーブル",
+     "シャワー"
+    ],
+    "answer": 1,
+    "word": "本棚",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「カレンダー」 mean?",
+    "choices": [
+     "household",
+     "vase",
+     "calendar",
+     "Japanese-style door"
+    ],
+    "answer": 2,
+    "word": "カレンダー",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「たばこ」 mean?",
+    "choices": [
+     "ashtray",
+     "toilet",
+     "tape recorder",
+     "cigarettes; tobacco"
+    ],
+    "answer": 3,
+    "word": "たばこ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “refrigerator”?",
+    "choices": [
+     "レコード",
+     "洗濯",
+     "カレンダー",
+     "冷蔵庫"
+    ],
+    "answer": 3,
+    "word": "冷蔵庫",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「ストーブ」 mean?",
+    "choices": [
+     "heater",
+     "radio cassette player",
+     "elevator",
+     "chair"
+    ],
+    "answer": 0,
+    "word": "ストーブ",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「箱」 mean?",
+    "choices": [
+     "entryway; entrance hall",
+     "box",
+     "elevator",
+     "electric light; electricity"
+    ],
+    "answer": 1,
+    "word": "箱",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “entrance”?",
+    "choices": [
+     "お手洗い",
+     "せっけん",
+     "入口",
+     "フィルム"
+    ],
+    "answer": 2,
+    "word": "入口",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「玄関」?",
+    "choices": [
+     "いす",
+     "せっけん",
+     "げんかん",
+     "レコード"
+    ],
+    "answer": 2,
+    "word": "玄関",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「ふろ」 mean?",
+    "choices": [
+     "bath",
+     "chair",
+     "thing",
+     "stairs"
+    ],
+    "answer": 0,
+    "word": "ふろ",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit8",
+  "seed": 2008,
+  "questions": [
+   {
+    "prompt": "What does 「ページ」 mean?",
+    "choices": [
+     "newspaper",
+     "meaning",
+     "English",
+     "page"
+    ],
+    "answer": 3,
+    "word": "ページ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “notebook”?",
+    "choices": [
+     "問題",
+     "ノート",
+     "学校",
+     "文章"
+    ],
+    "answer": 1,
+    "word": "ノート",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「大学」?",
+    "choices": [
+     "ふうとう",
+     "だいがく",
+     "しんぶん",
+     "がっこう"
+    ],
+    "answer": 1,
+    "word": "大学",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「学校」 mean?",
+    "choices": [
+     "fountain pen",
+     "lesson; class",
+     "pen",
+     "school"
+    ],
+    "answer": 3,
+    "word": "学校",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “paper”?",
+    "choices": [
+     "紙",
+     "意味",
+     "授業",
+     "教室"
+    ],
+    "answer": 0,
+    "word": "紙",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「教える」?",
+    "choices": [
+     "かんじ",
+     "ニュース",
+     "おしえる",
+     "ページ"
+    ],
+    "answer": 2,
+    "word": "教える",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「教室」 mean?",
+    "choices": [
+     "to remember",
+     "envelope",
+     "pen",
+     "classroom"
+    ],
+    "answer": 3,
+    "word": "教室",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “Chinese character”?",
+    "choices": [
+     "漢字",
+     "上手",
+     "質問",
+     "問題"
+    ],
+    "answer": 0,
+    "word": "漢字",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「机」?",
+    "choices": [
+     "ざっし",
+     "としょかん",
+     "つくえ",
+     "まんねんひつ"
+    ],
+    "answer": 2,
+    "word": "机",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「意味」 mean?",
+    "choices": [
+     "question",
+     "meaning",
+     "magazine",
+     "book"
+    ],
+    "answer": 1,
+    "word": "意味",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit9",
+  "seed": 2009,
+  "questions": [
+   {
+    "prompt": "What does 「公園」 mean?",
+    "choices": [
+     "job",
+     "park",
+     "post office",
+     "department store"
+    ],
+    "answer": 1,
+    "word": "公園",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “movie theater”?",
+    "choices": [
+     "町",
+     "建物",
+     "映画館",
+     "会社"
+    ],
+    "answer": 2,
+    "word": "映画館",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「働く」?",
+    "choices": [
+     "つとめる",
+     "ところ",
+     "まち",
+     "はたらく"
+    ],
+    "answer": 3,
+    "word": "働く",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「会社」 mean?",
+    "choices": [
+     "company",
+     "post office",
+     "next door; next to",
+     "place"
+    ],
+    "answer": 0,
+    "word": "会社",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “area”?",
+    "choices": [
+     "交番",
+     "辺",
+     "隣",
+     "建物"
+    ],
+    "answer": 1,
+    "word": "辺",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「村」?",
+    "choices": [
+     "むら",
+     "こうさてん",
+     "たてもの",
+     "へん"
+    ],
+    "answer": 0,
+    "word": "村",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「郵便局」 mean?",
+    "choices": [
+     "shop",
+     "next door; next to",
+     "foreign country",
+     "post office"
+    ],
+    "answer": 3,
+    "word": "郵便局",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “town”?",
+    "choices": [
+     "映画館",
+     "村",
+     "町",
+     "勤める"
+    ],
+    "answer": 2,
+    "word": "町",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「交番」?",
+    "choices": [
+     "ぎんこう",
+     "こうばん",
+     "みせ",
+     "ところ"
+    ],
+    "answer": 1,
+    "word": "交番",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「銀行」 mean?",
+    "choices": [
+     "bank",
+     "hotel",
+     "to work",
+     "embassy"
+    ],
+    "answer": 0,
+    "word": "銀行",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit10",
+  "seed": 2010,
+  "questions": [
+   {
+    "prompt": "What does 「左」 mean?",
+    "choices": [
+     "to turn; to bend",
+     "to go out",
+     "left side",
+     "north"
+    ],
+    "answer": 2,
+    "word": "左",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “east”?",
+    "choices": [
+     "左",
+     "飛行機",
+     "降りる",
+     "東"
+    ],
+    "answer": 3,
+    "word": "東",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「向こう」?",
+    "choices": [
+     "みなみ",
+     "にし",
+     "むこう",
+     "まがる"
+    ],
+    "answer": 2,
+    "word": "向こう",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「南」 mean?",
+    "choices": [
+     "airplane",
+     "east",
+     "to get off; to descend",
+     "south"
+    ],
+    "answer": 3,
+    "word": "南",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “car; automobile”?",
+    "choices": [
+     "切符",
+     "自動車",
+     "タクシー",
+     "南"
+    ],
+    "answer": 1,
+    "word": "自動車",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「橋」?",
+    "choices": [
+     "はし",
+     "にし",
+     "おりる",
+     "わたる"
+    ],
+    "answer": 0,
+    "word": "橋",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「角」 mean?",
+    "choices": [
+     "airplane",
+     "corner",
+     "to go across",
+     "to turn; to bend"
+    ],
+    "answer": 1,
+    "word": "角",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “train”?",
+    "choices": [
+     "電車",
+     "タクシー",
+     "出かける",
+     "渡る"
+    ],
+    "answer": 0,
+    "word": "電車",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「曲がる」?",
+    "choices": [
+     "つく",
+     "はし",
+     "まがる",
+     "むこう"
+    ],
+    "answer": 2,
+    "word": "曲がる",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「渡る」 mean?",
+    "choices": [
+     "to get on; to board",
+     "left side",
+     "airplane",
+     "to go across"
+    ],
+    "answer": 3,
+    "word": "渡る",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "review10",
+  "seed": 4010,
+  "questions": [
+   {
+    "prompt": "What does 「タクシー」 mean?",
+    "choices": [
+     "practice",
+     "strong; durable",
+     "news",
+     "taxi"
+    ],
+    "answer": 3,
+    "word": "タクシー",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “test”?",
+    "choices": [
+     "交番",
+     "テスト",
+     "葉書",
+     "店"
+    ],
+    "answer": 1,
+    "word": "テスト",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「ニュース」 mean?",
+    "choices": [
+     "news",
+     "classroom",
+     "car; vehicle",
+     "dictionary"
+    ],
+    "answer": 0,
+    "word": "ニュース",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「降りる」 mean?",
+    "choices": [
+     "police box",
+     "match",
+     "to get off; to descend",
+     "village"
+    ],
+    "answer": 2,
+    "word": "降りる",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to arrive at”?",
+    "choices": [
+     "着く",
+     "上手",
+     "戸",
+     "クラス"
+    ],
+    "answer": 0,
+    "word": "着く",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「手」?",
+    "choices": [
+     "ポスト",
+     "はこ",
+     "て",
+     "ふろ"
+    ],
+    "answer": 2,
+    "word": "手",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「洗濯」 mean?",
+    "choices": [
+     "vase",
+     "washing",
+     "telephone",
+     "envelope"
+    ],
+    "answer": 1,
+    "word": "洗濯",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “foreign country”?",
+    "choices": [
+     "問題",
+     "風邪",
+     "声",
+     "外国"
+    ],
+    "answer": 3,
+    "word": "外国",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「練習」?",
+    "choices": [
+     "せんたく",
+     "れんしゅう",
+     "ちかてつ",
+     "もん"
+    ],
+    "answer": 1,
+    "word": "練習",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「万年筆」 mean?",
+    "choices": [
+     "fountain pen",
+     "post office",
+     "school",
+     "cigarettes; tobacco"
+    ],
+    "answer": 0,
+    "word": "万年筆",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “sentence; writing”?",
+    "choices": [
+     "出口",
+     "マッチ",
+     "文章",
+     "紙"
+    ],
+    "answer": 2,
+    "word": "文章",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「葉書」?",
+    "choices": [
+     "りょこう",
+     "て",
+     "びょうき",
+     "はがき"
+    ],
+    "answer": 3,
+    "word": "葉書",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「電気」 mean?",
+    "choices": [
+     "head",
+     "match",
+     "to get tired",
+     "electric light; electricity"
+    ],
+    "answer": 3,
+    "word": "電気",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “thing”?",
+    "choices": [
+     "物",
+     "授業",
+     "問題",
+     "まっすぐ"
+    ],
+    "answer": 0,
+    "word": "物",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「本棚」?",
+    "choices": [
+     "ぶんしょう",
+     "べんきょう",
+     "ほんだな",
+     "いりぐち"
+    ],
+    "answer": 2,
+    "word": "本棚",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「目」 mean?",
+    "choices": [
+     "embassy",
+     "eye",
+     "shower",
+     "country"
+    ],
+    "answer": 1,
+    "word": "目",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “place”?",
+    "choices": [
+     "ふろ",
+     "東",
+     "薬",
+     "所"
+    ],
+    "answer": 3,
+    "word": "所",
+    "mode": "b"
+   },
+   {
+    "prompt": "Which word means “page”?",
+    "choices": [
+     "本",
+     "階段",
+     "ページ",
+     "テスト"
+    ],
+    "answer": 2,
+    "word": "ページ",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「ラジカセ」 mean?",
+    "choices": [
+     "dictionary",
+     "radio cassette player",
+     "not good at; poor (at)",
+     "garden"
+    ],
+    "answer": 1,
+    "word": "ラジカセ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “next door; next to”?",
+    "choices": [
+     "隣",
+     "交差点",
+     "鉛筆",
+     "たばこ"
+    ],
+    "answer": 0,
+    "word": "隣",
+    "mode": "b"
+   }
+  ]
+ },
+ {
+  "kind": "unit11",
+  "seed": 2011,
+  "questions": [
+   {
+    "prompt": "What does 「空」 mean?",
+    "choices": [
+     "snow",
+     "sky",
+     "clear weather",
+     "cloudy weather"
+    ],
+    "answer": 1,
+    "word": "空",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “cloudy weather”?",
+    "choices": [
+     "空",
+     "池",
+     "夏",
+     "曇り"
+    ],
+    "answer": 3,
+    "word": "曇り",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「秋」?",
+    "choices": [
+     "さく",
+     "はる",
+     "あき",
+     "ゆき"
+    ],
+    "answer": 2,
+    "word": "秋",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「動物」 mean?",
+    "choices": [
+     "animal",
+     "river",
+     "flower",
+     "to fall (rain, snow)"
+    ],
+    "answer": 0,
+    "word": "動物",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “wind”?",
+    "choices": [
+     "降る",
+     "風",
+     "犬",
+     "雨"
+    ],
+    "answer": 1,
+    "word": "風",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「晴れる」?",
+    "choices": [
+     "かわ",
+     "くもる",
+     "はれる",
+     "どうぶつ"
+    ],
+    "answer": 2,
+    "word": "晴れる",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「鳥」 mean?",
+    "choices": [
+     "bird",
+     "to fall (rain, snow)",
+     "to bloom",
+     "to blow"
+    ],
+    "answer": 0,
+    "word": "鳥",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “weather”?",
+    "choices": [
+     "曇る",
+     "川",
+     "ペット",
+     "天気"
+    ],
+    "answer": 3,
+    "word": "天気",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「吹く」?",
+    "choices": [
+     "てんき",
+     "いぬ",
+     "うみ",
+     "ふく"
+    ],
+    "answer": 3,
+    "word": "吹く",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「夏」 mean?",
+    "choices": [
+     "to get cloudy",
+     "summer",
+     "winter",
+     "pet"
+    ],
+    "answer": 1,
+    "word": "夏",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit12",
+  "seed": 2012,
+  "questions": [
+   {
+    "prompt": "What does 「軽い」 mean?",
+    "choices": [
+     "blue",
+     "spacious; wide",
+     "light",
+     "black"
+    ],
+    "answer": 2,
+    "word": "軽い",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “color”?",
+    "choices": [
+     "色",
+     "白",
+     "小さい",
+     "小さな"
+    ],
+    "answer": 0,
+    "word": "色",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「厚い」?",
+    "choices": [
+     "あつい",
+     "あか",
+     "くろ",
+     "おおきい"
+    ],
+    "answer": 0,
+    "word": "厚い",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「黄色い」 mean?",
+    "choices": [
+     "color",
+     "green",
+     "yellow",
+     "length; height"
+    ],
+    "answer": 2,
+    "word": "黄色い",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “thin; weak”?",
+    "choices": [
+     "赤い",
+     "厚い",
+     "小さい",
+     "薄い"
+    ],
+    "answer": 3,
+    "word": "薄い",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「たて」 mean?",
+    "choices": [
+     "tall; expensive",
+     "length; height",
+     "brown",
+     "big"
+    ],
+    "answer": 1,
+    "word": "たて",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「青」 mean?",
+    "choices": [
+     "yellow",
+     "round; circular",
+     "blue",
+     "black"
+    ],
+    "answer": 2,
+    "word": "青",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “yellow”?",
+    "choices": [
+     "大きな",
+     "黄色",
+     "重い",
+     "小さな"
+    ],
+    "answer": 1,
+    "word": "黄色",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「大きな」?",
+    "choices": [
+     "ほそい",
+     "あか",
+     "おおきい",
+     "おおきな"
+    ],
+    "answer": 3,
+    "word": "大きな",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「小さい」 mean?",
+    "choices": [
+     "little",
+     "blue",
+     "big",
+     "white"
+    ],
+    "answer": 0,
+    "word": "小さい",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit13",
+  "seed": 2013,
+  "questions": [
+   {
+    "prompt": "What does 「ワイシャツ」 mean?",
+    "choices": [
+     "handkerchief",
+     "dress shirt",
+     "to sell",
+     "clothes"
+    ],
+    "answer": 1,
+    "word": "ワイシャツ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “clothes”?",
+    "choices": [
+     "財布",
+     "スカート",
+     "貸す",
+     "服"
+    ],
+    "answer": 3,
+    "word": "服",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「借りる」?",
+    "choices": [
+     "かう",
+     "コート",
+     "かりる",
+     "ネクタイ"
+    ],
+    "answer": 2,
+    "word": "借りる",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「はく」 mean?",
+    "choices": [
+     "to wear (lower body)",
+     "shopping",
+     "to take off (clothes)",
+     "tie; necktie"
+    ],
+    "answer": 0,
+    "word": "はく",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “pocket”?",
+    "choices": [
+     "ボタン",
+     "ポケット",
+     "コート",
+     "財布"
+    ],
+    "answer": 1,
+    "word": "ポケット",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「ハンカチ」 mean?",
+    "choices": [
+     "handkerchief",
+     "to sell",
+     "glasses",
+     "socks"
+    ],
+    "answer": 0,
+    "word": "ハンカチ",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「洋服」 mean?",
+    "choices": [
+     "dress shirt",
+     "business suit",
+     "jacket",
+     "western-style clothes"
+    ],
+    "answer": 3,
+    "word": "洋服",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “glasses”?",
+    "choices": [
+     "洋服",
+     "ポケット",
+     "眼鏡",
+     "ハンカチ"
+    ],
+    "answer": 2,
+    "word": "眼鏡",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「傘」?",
+    "choices": [
+     "かいもの",
+     "はく",
+     "かばん",
+     "かさ"
+    ],
+    "answer": 3,
+    "word": "傘",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「セーター」 mean?",
+    "choices": [
+     "sweater",
+     "money",
+     "glasses",
+     "hat"
+    ],
+    "answer": 0,
+    "word": "セーター",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit14",
+  "seed": 2014,
+  "questions": [
+   {
+    "prompt": "What does 「パーティー」 mean?",
+    "choices": [
+     "to run",
+     "party",
+     "guitar",
+     "to sing"
+    ],
+    "answer": 1,
+    "word": "パーティー",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to play; to enjoy oneself”?",
+    "choices": [
+     "写真",
+     "パーティー",
+     "遊ぶ",
+     "走る"
+    ],
+    "answer": 2,
+    "word": "遊ぶ",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「カメラ」 mean?",
+    "choices": [
+     "camera",
+     "to climb",
+     "swimming pool",
+     "rest; a day off"
+    ],
+    "answer": 0,
+    "word": "カメラ",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「ギター」 mean?",
+    "choices": [
+     "to sing",
+     "photo; photograph",
+     "guitar",
+     "to take (a photo)"
+    ],
+    "answer": 2,
+    "word": "ギター",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “song”?",
+    "choices": [
+     "パーティー",
+     "カメラ",
+     "弾く",
+     "歌"
+    ],
+    "answer": 3,
+    "word": "歌",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「撮る」?",
+    "choices": [
+     "おんがく",
+     "とる",
+     "しゃしん",
+     "スポーツ"
+    ],
+    "answer": 1,
+    "word": "撮る",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「休み」 mean?",
+    "choices": [
+     "party",
+     "to take (a photo)",
+     "rest; a day off",
+     "sports"
+    ],
+    "answer": 2,
+    "word": "休み",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “photo; photograph”?",
+    "choices": [
+     "休み",
+     "写真",
+     "歌",
+     "散歩"
+    ],
+    "answer": 1,
+    "word": "写真",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「散歩」?",
+    "choices": [
+     "さんぽ",
+     "えいが",
+     "あそぶ",
+     "のぼる"
+    ],
+    "answer": 0,
+    "word": "散歩",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「登る」 mean?",
+    "choices": [
+     "movie",
+     "rest; a day off",
+     "picture",
+     "to climb"
+    ],
+    "answer": 3,
+    "word": "登る",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit15",
+  "seed": 2015,
+  "questions": [
+   {
+    "prompt": "What does 「歩く」 mean?",
+    "choices": [
+     "to understand",
+     "to walk",
+     "to know",
+     "to speak"
+    ],
+    "answer": 1,
+    "word": "歩く",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to live in”?",
+    "choices": [
+     "飲む",
+     "分かる",
+     "住む",
+     "起きる"
+    ],
+    "answer": 2,
+    "word": "住む",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「話す」?",
+    "choices": [
+     "あげる",
+     "いれる",
+     "おす",
+     "はなす"
+    ],
+    "answer": 3,
+    "word": "話す",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「見る」 mean?",
+    "choices": [
+     "to see; to watch",
+     "to sit",
+     "to finish",
+     "to enter; to contain"
+    ],
+    "answer": 0,
+    "word": "見る",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to use”?",
+    "choices": [
+     "する",
+     "押す",
+     "行く",
+     "使う"
+    ],
+    "answer": 3,
+    "word": "使う",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「来る」?",
+    "choices": [
+     "くる",
+     "いう",
+     "たべる",
+     "はなす"
+    ],
+    "answer": 0,
+    "word": "来る",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「出る」 mean?",
+    "choices": [
+     "to go to bed; to sleep",
+     "to appear; to leave",
+     "to read",
+     "to meet"
+    ],
+    "answer": 1,
+    "word": "出る",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to know”?",
+    "choices": [
+     "上げる",
+     "来る",
+     "知る",
+     "分かる"
+    ],
+    "answer": 2,
+    "word": "知る",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「座る」?",
+    "choices": [
+     "わかる",
+     "すわる",
+     "はなす",
+     "あける"
+    ],
+    "answer": 1,
+    "word": "座る",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「作る」 mean?",
+    "choices": [
+     "to read",
+     "to meet",
+     "to make",
+     "to write"
+    ],
+    "answer": 2,
+    "word": "作る",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "review15",
+  "seed": 4015,
+  "questions": [
+   {
+    "prompt": "What does 「スリッパ」 mean?",
+    "choices": [
+     "slippers",
+     "white",
+     "pond",
+     "to push; to press"
+    ],
+    "answer": 0,
+    "word": "スリッパ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to bloom”?",
+    "choices": [
+     "鳥",
+     "終わる",
+     "読む",
+     "咲く"
+    ],
+    "answer": 3,
+    "word": "咲く",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「鳴く」?",
+    "choices": [
+     "なく",
+     "おす",
+     "コート",
+     "しろ"
+    ],
+    "answer": 0,
+    "word": "鳴く",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「上げる」 mean?",
+    "choices": [
+     "white",
+     "to raise; to give",
+     "to forget",
+     "music"
+    ],
+    "answer": 1,
+    "word": "上げる",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “guitar”?",
+    "choices": [
+     "終わる",
+     "赤",
+     "立つ",
+     "ギター"
+    ],
+    "answer": 3,
+    "word": "ギター",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「押す」?",
+    "choices": [
+     "めがね",
+     "きる",
+     "おす",
+     "ふとい"
+    ],
+    "answer": 2,
+    "word": "押す",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「知る」 mean?",
+    "choices": [
+     "to write",
+     "to sing",
+     "heavy",
+     "to know"
+    ],
+    "answer": 3,
+    "word": "知る",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to finish”?",
+    "choices": [
+     "終わる",
+     "書く",
+     "川",
+     "ズボン"
+    ],
+    "answer": 0,
+    "word": "終わる",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「持つ」?",
+    "choices": [
+     "おかね",
+     "あう",
+     "もつ",
+     "およぐ"
+    ],
+    "answer": 2,
+    "word": "持つ",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「ボタン」 mean?",
+    "choices": [
+     "short; low",
+     "button",
+     "skirt",
+     "camera"
+    ],
+    "answer": 1,
+    "word": "ボタン",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to do”?",
+    "choices": [
+     "音楽",
+     "する",
+     "大きな",
+     "靴"
+    ],
+    "answer": 1,
+    "word": "する",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「財布」?",
+    "choices": [
+     "うすい",
+     "あおい",
+     "さいふ",
+     "ギター"
+    ],
+    "answer": 2,
+    "word": "財布",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「かばん」 mean?",
+    "choices": [
+     "to say",
+     "sports",
+     "tall; expensive",
+     "bag"
+    ],
+    "answer": 3,
+    "word": "かばん",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to put”?",
+    "choices": [
+     "置く",
+     "スポーツ",
+     "傘",
+     "ポケット"
+    ],
+    "answer": 0,
+    "word": "置く",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「写真」?",
+    "choices": [
+     "くつ",
+     "しゃしん",
+     "たつ",
+     "あそぶ"
+    ],
+    "answer": 1,
+    "word": "写真",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「暇」 mean?",
+    "choices": [
+     "free time",
+     "brown",
+     "to run",
+     "shoes"
+    ],
+    "answer": 0,
+    "word": "暇",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to wait”?",
+    "choices": [
+     "話す",
+     "写真",
+     "寝る",
+     "待つ"
+    ],
+    "answer": 3,
+    "word": "待つ",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「春」?",
+    "choices": [
+     "カメラ",
+     "あかい",
+     "はる",
+     "ある"
+    ],
+    "answer": 2,
+    "word": "春",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「茶色」 mean?",
+    "choices": [
+     "wind",
+     "to sit",
+     "brown",
+     "to open; to be open"
+    ],
+    "answer": 2,
+    "word": "茶色",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “big”?",
+    "choices": [
+     "鳴く",
+     "大きな",
+     "降る",
+     "休み"
+    ],
+    "answer": 1,
+    "word": "大きな",
+    "mode": "b"
+   }
+  ]
+ },
+ {
+  "kind": "unit16",
+  "seed": 2016,
+  "questions": [
+   {
+    "prompt": "What does 「できる」 mean?",
+    "choices": [
+     "to copy",
+     "to smoke; to breathe in",
+     "to differ",
+     "to be able to"
+    ],
+    "answer": 3,
+    "word": "できる",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to fly”?",
+    "choices": [
+     "飛ぶ",
+     "困る",
+     "吸う",
+     "頼む"
+    ],
+    "answer": 0,
+    "word": "飛ぶ",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「磨く」?",
+    "choices": [
+     "けす",
+     "かかる",
+     "なる",
+     "みがく"
+    ],
+    "answer": 3,
+    "word": "磨く",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「つける」 mean?",
+    "choices": [
+     "to make (a phone call)",
+     "to take",
+     "to turn on",
+     "to become"
+    ],
+    "answer": 2,
+    "word": "つける",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to show”?",
+    "choices": [
+     "並べる",
+     "見せる",
+     "締める",
+     "困る"
+    ],
+    "answer": 1,
+    "word": "見せる",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「結婚」?",
+    "choices": [
+     "けっこん",
+     "たのむ",
+     "はじまる",
+     "つける"
+    ],
+    "answer": 0,
+    "word": "結婚",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「返す」 mean?",
+    "choices": [
+     "to turn on",
+     "to return (something)",
+     "to lose",
+     "to do (casual)"
+    ],
+    "answer": 1,
+    "word": "返す",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to rest”?",
+    "choices": [
+     "かける",
+     "締める",
+     "止まる",
+     "休む"
+    ],
+    "answer": 3,
+    "word": "休む",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「始まる」?",
+    "choices": [
+     "はじまる",
+     "こまる",
+     "やすむ",
+     "かける"
+    ],
+    "answer": 0,
+    "word": "始まる",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「いる」 mean?",
+    "choices": [
+     "to hold up (an umbrella)",
+     "to tie",
+     "to be; to exist",
+     "to call; to invite"
+    ],
+    "answer": 2,
+    "word": "いる",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit17",
+  "seed": 2017,
+  "questions": [
+   {
+    "prompt": "What does 「欲しい」 mean?",
+    "choices": [
+     "easy; simple",
+     "warm",
+     "want",
+     "dangerous"
+    ],
+    "answer": 2,
+    "word": "欲しい",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “early”?",
+    "choices": [
+     "若い",
+     "早い",
+     "明るい",
+     "つまらない"
+    ],
+    "answer": 1,
+    "word": "早い",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「遅い」?",
+    "choices": [
+     "ちかい",
+     "おもしろい",
+     "ほしい",
+     "おそい"
+    ],
+    "answer": 3,
+    "word": "遅い",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「甘い」 mean?",
+    "choices": [
+     "sweet",
+     "spicy",
+     "many",
+     "hot"
+    ],
+    "answer": 0,
+    "word": "甘い",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “boring”?",
+    "choices": [
+     "辛い",
+     "つまらない",
+     "強い",
+     "悪い"
+    ],
+    "answer": 1,
+    "word": "つまらない",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「少ない」?",
+    "choices": [
+     "すくない",
+     "くらい",
+     "あつい",
+     "わかい"
+    ],
+    "answer": 0,
+    "word": "少ない",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「暑い」 mean?",
+    "choices": [
+     "interesting; funny",
+     "cold to the touch",
+     "hot",
+     "old"
+    ],
+    "answer": 2,
+    "word": "暑い",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “noisy; annoying”?",
+    "choices": [
+     "新しい",
+     "悪い",
+     "暗い",
+     "煩い"
+    ],
+    "answer": 3,
+    "word": "煩い",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「忙しい」?",
+    "choices": [
+     "わるい",
+     "いそがしい",
+     "ぬるい",
+     "おいしい"
+    ],
+    "answer": 1,
+    "word": "忙しい",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「強い」 mean?",
+    "choices": [
+     "easy; simple",
+     "busy",
+     "strong",
+     "spicy"
+    ],
+    "answer": 2,
+    "word": "強い",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit18",
+  "seed": 2018,
+  "questions": [
+   {
+    "prompt": "What does 「静か」 mean?",
+    "choices": [
+     "famous",
+     "useful; convenient",
+     "lively; bustling",
+     "quiet"
+    ],
+    "answer": 3,
+    "word": "静か",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “very”?",
+    "choices": [
+     "たいへん",
+     "同じ",
+     "有名",
+     "嫌い"
+    ],
+    "answer": 0,
+    "word": "たいへん",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「便利」?",
+    "choices": [
+     "だいすき",
+     "べんり",
+     "たいへん",
+     "たいせつ"
+    ],
+    "answer": 1,
+    "word": "便利",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「りっぱ」 mean?",
+    "choices": [
+     "to like; fond of",
+     "pretty; clean",
+     "splendid; impressive",
+     "quiet"
+    ],
+    "answer": 2,
+    "word": "りっぱ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “various”?",
+    "choices": [
+     "きれい",
+     "嫌",
+     "たいへん",
+     "いろいろ"
+    ],
+    "answer": 3,
+    "word": "いろいろ",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「嫌い」?",
+    "choices": [
+     "きらい",
+     "きれい",
+     "ゆうめい",
+     "いや"
+    ],
+    "answer": 0,
+    "word": "嫌い",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「結構」 mean?",
+    "choices": [
+     "important",
+     "pretty; clean",
+     "enough; all right",
+     "famous"
+    ],
+    "answer": 2,
+    "word": "結構",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “important”?",
+    "choices": [
+     "いろいろ",
+     "りっぱ",
+     "賑やか",
+     "大切"
+    ],
+    "answer": 3,
+    "word": "大切",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「大好き」?",
+    "choices": [
+     "おなじ",
+     "だいすき",
+     "すき",
+     "いろいろ"
+    ],
+    "answer": 1,
+    "word": "大好き",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「有名」 mean?",
+    "choices": [
+     "famous",
+     "important",
+     "various",
+     "unpleasant"
+    ],
+    "answer": 0,
+    "word": "有名",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit19",
+  "seed": 2019,
+  "questions": [
+   {
+    "prompt": "What does 「あちら」 mean?",
+    "choices": [
+     "over there; that way",
+     "what",
+     "this",
+     "where"
+    ],
+    "answer": 0,
+    "word": "あちら",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “this”?",
+    "choices": [
+     "あそこ",
+     "そちら",
+     "あっち",
+     "これ"
+    ],
+    "answer": 3,
+    "word": "これ",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「ここ」 mean?",
+    "choices": [
+     "why",
+     "that (near you)",
+     "here",
+     "this"
+    ],
+    "answer": 2,
+    "word": "ここ",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「あの」 mean?",
+    "choices": [
+     "what",
+     "that over there",
+     "this",
+     "which (of two)"
+    ],
+    "answer": 1,
+    "word": "あの",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “this way; this person”?",
+    "choices": [
+     "こちら",
+     "あそこ",
+     "どこ",
+     "あの"
+    ],
+    "answer": 0,
+    "word": "こちら",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「そっち」 mean?",
+    "choices": [
+     "here",
+     "why",
+     "there (near you); that way (casual)",
+     "which (of two)"
+    ],
+    "answer": 2,
+    "word": "そっち",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「どこ」 mean?",
+    "choices": [
+     "here",
+     "where",
+     "which",
+     "this"
+    ],
+    "answer": 1,
+    "word": "どこ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “how”?",
+    "choices": [
+     "あれ",
+     "あちら",
+     "あっち",
+     "どう"
+    ],
+    "answer": 3,
+    "word": "どう",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「どっち」 mean?",
+    "choices": [
+     "that (near you)",
+     "how",
+     "why",
+     "which (of two); which way"
+    ],
+    "answer": 3,
+    "word": "どっち",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「この」 mean?",
+    "choices": [
+     "this",
+     "that (near you)",
+     "how (polite)",
+     "there (near you); that way"
+    ],
+    "answer": 0,
+    "word": "この",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "unit20",
+  "seed": 2020,
+  "questions": [
+   {
+    "prompt": "What does 「下」 mean?",
+    "choices": [
+     "exactly",
+     "below",
+     "probably",
+     "many"
+    ],
+    "answer": 1,
+    "word": "下",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “best; first”?",
+    "choices": [
+     "など",
+     "それから",
+     "いちばん",
+     "たぶん"
+    ],
+    "answer": 2,
+    "word": "いちばん",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「ほんとう」 mean?",
+    "choices": [
+     "below",
+     "sometimes",
+     "near",
+     "truth"
+    ],
+    "answer": 3,
+    "word": "ほんとう",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「とても」 mean?",
+    "choices": [
+     "best; first",
+     "already",
+     "very",
+     "a little; a bit"
+    ],
+    "answer": 2,
+    "word": "とても",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “all”?",
+    "choices": [
+     "あまり",
+     "全部",
+     "たくさん",
+     "近く"
+    ],
+    "answer": 1,
+    "word": "全部",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「たぶん」 mean?",
+    "choices": [
+     "probably",
+     "often; well",
+     "other; the rest",
+     "if that is the case; well then"
+    ],
+    "answer": 0,
+    "word": "たぶん",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「もっと」 mean?",
+    "choices": [
+     "slowly",
+     "more",
+     "a little; just a moment",
+     "near; beside"
+    ],
+    "answer": 1,
+    "word": "もっと",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “many”?",
+    "choices": [
+     "だんだん",
+     "でも",
+     "たくさん",
+     "下"
+    ],
+    "answer": 2,
+    "word": "たくさん",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「もう」 mean?",
+    "choices": [
+     "already",
+     "however",
+     "again; and",
+     "on top of"
+    ],
+    "answer": 0,
+    "word": "もう",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「外」 mean?",
+    "choices": [
+     "other; the rest",
+     "very",
+     "on top of",
+     "outside"
+    ],
+    "answer": 3,
+    "word": "外",
+    "mode": "a"
+   }
+  ]
+ },
+ {
+  "kind": "review20",
+  "seed": 4020,
+  "questions": [
+   {
+    "prompt": "Which word means “where”?",
+    "choices": [
+     "どこ",
+     "かかる",
+     "あの",
+     "寒い"
+    ],
+    "answer": 0,
+    "word": "どこ",
+    "mode": "b"
+   },
+   {
+    "prompt": "Which word means “what”?",
+    "choices": [
+     "上",
+     "何",
+     "時々",
+     "できる"
+    ],
+    "answer": 1,
+    "word": "何",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「速い」?",
+    "choices": [
+     "それから",
+     "ちかく",
+     "これ",
+     "はやい"
+    ],
+    "answer": 3,
+    "word": "速い",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「遅い」 mean?",
+    "choices": [
+     "to die",
+     "dangerous",
+     "late; slow",
+     "useful; convenient"
+    ],
+    "answer": 2,
+    "word": "遅い",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “that place”?",
+    "choices": [
+     "そこ",
+     "この",
+     "悪い",
+     "もう"
+    ],
+    "answer": 0,
+    "word": "そこ",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「近い」?",
+    "choices": [
+     "あの",
+     "ならぶ",
+     "そっち",
+     "ちかい"
+    ],
+    "answer": 3,
+    "word": "近い",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「後ろ」 mean?",
+    "choices": [
+     "below",
+     "sweet",
+     "behind",
+     "dirty"
+    ],
+    "answer": 2,
+    "word": "後ろ",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “to stop”?",
+    "choices": [
+     "閉まる",
+     "止まる",
+     "たいへん",
+     "それから"
+    ],
+    "answer": 1,
+    "word": "止まる",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「結婚」 mean?",
+    "choices": [
+     "marriage",
+     "bad",
+     "beside; side",
+     "to be; to exist"
+    ],
+    "answer": 0,
+    "word": "結婚",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “famous”?",
+    "choices": [
+     "ちょうど",
+     "遅い",
+     "ここ",
+     "有名"
+    ],
+    "answer": 3,
+    "word": "有名",
+    "mode": "b"
+   },
+   {
+    "prompt": "Which word means “to hand over”?",
+    "choices": [
+     "それでは",
+     "好き",
+     "渡す",
+     "始まる"
+    ],
+    "answer": 2,
+    "word": "渡す",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「よく」 mean?",
+    "choices": [
+     "splendid; impressive",
+     "often; well",
+     "dirty",
+     "instantly"
+    ],
+    "answer": 1,
+    "word": "よく",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「きれい」 mean?",
+    "choices": [
+     "pretty; clean",
+     "already",
+     "cold to the touch",
+     "that place"
+    ],
+    "answer": 0,
+    "word": "きれい",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “truth”?",
+    "choices": [
+     "休む",
+     "ほんとう",
+     "弱い",
+     "そこ"
+    ],
+    "answer": 1,
+    "word": "ほんとう",
+    "mode": "b"
+   },
+   {
+    "prompt": "What does 「かわいい」 mean?",
+    "choices": [
+     "same",
+     "to turn on",
+     "cute",
+     "to close; to be closed"
+    ],
+    "answer": 2,
+    "word": "かわいい",
+    "mode": "a"
+   },
+   {
+    "prompt": "What does 「無くす」 mean?",
+    "choices": [
+     "often; well",
+     "delicious",
+     "to die",
+     "to lose"
+    ],
+    "answer": 3,
+    "word": "無くす",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “beside; side”?",
+    "choices": [
+     "欲しい",
+     "もっと",
+     "おもしろい",
+     "横"
+    ],
+    "answer": 3,
+    "word": "横",
+    "mode": "b"
+   },
+   {
+    "prompt": "How do you read 「休む」?",
+    "choices": [
+     "だいすき",
+     "はる",
+     "やすむ",
+     "つよい"
+    ],
+    "answer": 2,
+    "word": "休む",
+    "mode": "c"
+   },
+   {
+    "prompt": "What does 「それから」 mean?",
+    "choices": [
+     "after that",
+     "and so on; etc.",
+     "to take (time or money)",
+     "outside"
+    ],
+    "answer": 0,
+    "word": "それから",
+    "mode": "a"
+   },
+   {
+    "prompt": "Which word means “warm”?",
+    "choices": [
+     "外",
+     "暖かい",
+     "それでは",
+     "悪い"
+    ],
+    "answer": 1,
+    "word": "暖かい",
+    "mode": "b"
+   }
+  ]
+ }
+]
