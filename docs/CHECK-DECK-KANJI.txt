@@ -1,0 +1,107 @@
+# JapanAtlas JLPT N5 漢字 Ankiデッキ 全カードデータ（103枚）
+# 出典: japanese-kanji-n5-flashcards.apkg（Etsy listing 4623106192 の納品ファイル）から直接書き出し
+# 形式: No. | 漢字 | 音読み | 訓読み | 意味 | 画数 | 例語1（語 / 読み / ローマ字 / 英訳）| 例語2（同）
+
+1 | 日 | ニチ、ジツ | ひ、-び、-か | day, sun | 4 | 明日（あした / ashita / tomorrow） | 一日（いちにち / ichinichi / one day）
+2 | 一 | イチ、イツ | ひと-、ひと(つ) | one | 1 | 一（いち / ichi / one） | 一日（いちにち / ichinichi / one day）
+3 | 国 | コク | くに | country | 8 | 国（くに / kuni / country） | 外国（がいこく / gaikoku / foreign country）
+4 | 会 | カイ、エ | あ(う)、あ(わせる) | meeting, meet, association | 6 | 会う（あう / au / to meet） | 会社（かいしゃ / kaisha / company）
+5 | 人 | ジン、ニン | ひと、-り、-と | person | 2 | 人（ひと / hito / person） | 大人（おとな / otona / adult）
+6 | 年 | ネン | とし | year, counter for years | 6 | 年（とし / toshi / year） | 去年（きょねん / kyonen / last year）
+7 | 大 | ダイ、タイ | おお-、おお(きい)、-おお(いに) | large, big | 3 | 大勢（おおぜい / oozei / great number of people） | 大人（おとな / otona / adult）
+8 | 十 | ジュウ、ジッ、ジュッ | とお、と、そ | ten | 2 | 十（じゅう / juu / ten） | 十日（とおか / tooka / ten days）
+9 | 二 | ニ、ジ | ふた、ふた(つ)、ふたたび | two | 2 | 二（に / ni / two） | 二つ（ふたつ / futatsu / two）
+10 | 本 | ホン | もと | book, present, main | 5 | 本（ほん / hon / book） | 本棚（ほんだな / hondana / bookshelves）
+11 | 中 | チュウ | なか、うち、あた(る) | in, inside, middle | 4 | 中（なか / naka / middle） | 背中（せなか / senaka / back of the body）
+12 | 長 | チョウ | なが(い)、おさ | long, leader, superior | 8 | 長い（ながい / nagai / long） | 課長（かちょう / kachou / section manager）
+13 | 出 | シュツ、スイ | で(る)、-で、だ(す) | exit, leave, go out | 5 | 出す（だす / dasu / to put out） | 出口（でぐち / deguchi / exit）
+14 | 三 | サン、ゾウ | み、み(つ)、みっ(つ) | three | 3 | 三（さん / san / three） | 三日（みっか / mikka / three days）
+15 | 時 | ジ | とき、-どき | time, hour | 10 | 時（とき / toki / time） | 時間（じかん / jikan / time）
+16 | 行 | コウ、ギョウ、アン | い(く)、ゆ(く)、-ゆ(き)、おこな(う) | going, journey, carry out | 6 | 行く（いく / iku / to go） | 銀行（ぎんこう / ginkou / bank）
+17 | 社 | シャ | やしろ | company, firm, shrine | 7 | 会社（かいしゃ / kaisha / company） | 社会（しゃかい / shakai / society）
+18 | 見 | ケン | み(る)、み(える)、み(せる) | see | 7 | 見る（みる / miru / to see） | 見せる（みせる / miseru / to show）
+19 | 月 | ゲツ、ガツ | つき | month, moon | 4 | 今月（こんげつ / kongetsu / this month） | 先月（せんげつ / sengetsu / last month）
+20 | 分 | ブン、フン、ブ | わ(ける)、わ(け)、わ(かれる)、わ(かる) | part, minute of time, segment, understand | 4 | 分（ぶん / bun / part; share） | 自分（じぶん / jibun / oneself）
+21 | 後 | ゴ、コウ | あと、のち、うし(ろ) | behind, back, later | 9 | 後（あと / ato / afterwards） | 後ろ（うしろ / ushiro / behind）
+22 | 前 | ゼン | まえ、-まえ | in front, before | 9 | 前（まえ / mae / before） | 午前（ごぜん / gozen / morning）
+23 | 生 | セイ、ショウ | い(きる)、い(かす)、い(ける)、う(まれる)、なま | life, genuine, birth | 5 | 学生（がくせい / gakusei / student） | 生徒（せいと / seito / pupil）
+24 | 五 | ゴ | いつ、いつ(つ) | five | 4 | 五（ご / go / five） | 五日（いつか / itsuka / five days）
+25 | 間 | カン、ケン | あいだ、ま、あい | interval, space | 12 | 間（あいだ / aida / a space） | 時間（じかん / jikan / time）
+26 | 上 | ジョウ、ショウ、シャン | うえ、-うえ、うわ-、あ(がる)、あ(げる)、のぼ(る) | above, up | 3 | 上（うえ / ue / on top of） | 上着（うわぎ / uwagi / jacket）
+27 | 東 | トウ | ひがし | east | 8 | 東（ひがし / higashi / east） | 東京（とうきょう / toukyou / Tokyo）
+28 | 四 | シ | よ、よ(つ)、よっ(つ)、よん | four | 5 | 四（し / shi / four） | 四日（よっか / yokka / four days）
+29 | 今 | コン、キン | いま | now | 4 | 今（いま / ima / now） | 今日（きょう / kyou / today）
+30 | 新 | シン | あたら(しい)、あら(た)、にい- | new | 13 | 新聞（しんぶん / shinbun / newspaper） | 新しい（あたらしい / atarashii / new）
+31 | 金 | キン、コン、ゴン | かね、かな-、-がね | gold, money | 8 | 金（かね / kane / money） | お金（おかね / okane / money）
+32 | 九 | キュウ、ク | ここの、ここの(つ) | nine | 2 | 九（きゅう / kyuu / nine） | 九日（ここのか / kokonoka / nine days）
+33 | 入 | ニュウ、ジュ | い(る)、-い(る)、-い(り)、はい(る)、い(れる) | enter, insert | 2 | 入口（いりぐち / iriguchi / entrance） | 入る（はいる / hairu / to enter）
+34 | 立 | リツ、リュウ | た(つ)、-た(つ)、た(ち-) | stand up, rise, set up | 5 | 立つ（たつ / tatsu / to stand） | 立てる（たてる / tateru / to stand something up）
+35 | 手 | シュ、ズ | て、て-、-て | hand | 4 | 手（て / te / hand） | 切手（きって / kitte / postage stamp）
+36 | 学 | ガク | まな(ぶ) | study, learning, science | 8 | 学生（がくせい / gakusei / student） | 学校（がっこう / gakkou / school）
+37 | 高 | コウ | たか(い)、たか、-だか | high, tall, expensive | 10 | 高い（たかい / takai / tall） | 高校（こうこう / koukou / high school）
+38 | 円 | エン | まる(い)、まる、まど | circle, yen, round | 4 | 円（えん / en / yen (Japanese currency)） | 百円（ひゃくえん / hyakuen / one hundred yen）
+39 | 子 | シ、ス、ツ | こ、-こ、ね | child, sign of the rat, 11PM-1AM | 3 | 子（こ / ko / child） | 子供（こども / kodomo / child）
+40 | 目 | モク、ボク | め、-め、ま- | eye, look, insight | 5 | 目（め / me / eye） | 科目（かもく / kamoku / (school) subject）
+41 | 外 | ガイ、ゲ | そと、ほか、はず(す) | outside | 5 | 外（そと / soto / outside） | 外国（がいこく / gaikoku / foreign country）
+42 | 言 | ゲン、ゴン | い(う)、こと | say, word | 7 | 言う（いう / iu / to say） | 言葉（ことば / kotoba / word）
+43 | 八 | ハチ、ハツ | や、や(つ)、やっ(つ) | eight | 2 | 八（はち / hachi / eight） | 八つ（やっつ / yattsu / eight）
+44 | 六 | ロク、リク | む、む(つ)、むっ(つ) | six | 4 | 六（ろく / roku / six） | 六日（むいか / muika / six days）
+45 | 下 | カ、ゲ | した、しも、もと、さ(がる)、くだ(さる)、お(りる) | below, down, descend | 3 | 下（した / shita / below） | 靴下（くつした / kutsushita / socks）
+46 | 来 | ライ、タイ | く(る)、きた(る)、きた(す) | come, due, next | 7 | 来る（くる / kuru / to come） | 来月（らいげつ / raigetsu / next month）
+47 | 気 | キ、ケ | いき、き | spirit, mind, air | 6 | 気（き / ki / spirit） | 元気（げんき / genki / healthy; energetic）
+48 | 小 | ショウ | ちい(さい)、こ-、お- | little, small | 3 | 小学校（しょうがっこう / shougakkou / elementary school） | 小さい（ちいさい / chiisai / little）
+49 | 七 | シチ | なな、なな(つ)、なの | seven | 2 | 七（しち / shichi / seven） | 七つ（ななつ / nanatsu / seven）
+50 | 山 | サン、セン | やま | mountain | 3 | 山（やま / yama / mountain） | 登山（とざん / tozan / mountain-climbing）
+51 | 話 | ワ | はな(す)、はなし | tale, talk | 13 | 話（はなし / hanashi / talk） | 電話（でんわ / denwa / telephone）
+52 | 多 | タ | おお(い) | many, much, frequent | 6 | 多い（おおい / ooi / many） | 多少（たしょう / tashou / more or less）
+53 | 安 | アン | やす(い)、やす(まる)、やす(らか) | cheap, relax, quiet | 6 | 安い（やすい / yasui / cheap） | 安心（あんしん / anshin / relief）
+54 | 女 | ジョ、ニョ、ニョウ | おんな、め | woman, female | 3 | 女（おんな / onna / woman） | 女の子（おんなのこ / onnanoko / girl）
+55 | 北 | ホク | きた | north | 5 | 北（きた / kita / north） | 北海道（ほっかいどう / hokkaidou / Hokkaido）
+56 | 午 | ゴ | うま | noon, sign of the horse, 11AM-1PM | 4 | 午後（ごご / gogo / afternoon） | 午前（ごぜん / gozen / morning）
+57 | 百 | ヒャク、ビャク | もも | hundred | 6 | 百（ひゃく / hyaku / hundred） | 三百（さんびゃく / sanbyaku / three hundred）
+58 | 書 | ショ | か(く)、-が(き)、-がき | write | 10 | 書く（かく / kaku / to write） | 辞書（じしょ / jisho / dictionary）
+59 | 先 | セン | さき、ま(ず) | before, ahead, previous | 6 | 先（さき / saki / ahead） | 先月（せんげつ / sengetsu / last month）
+60 | 名 | メイ、ミョウ | な、-な | name, noted, distinguished | 6 | 名（な / na / name） | 名前（なまえ / namae / name）
+61 | 川 | セン | かわ | stream, river | 3 | 川（かわ / kawa / river） | 小川（おがわ / ogawa / stream; brook）
+62 | 千 | セン | ち | thousand | 3 | 千（せん / sen / thousand） | 千円（せんえん / sen'en / one thousand yen）
+63 | 道 | ドウ、トウ | みち | road, street, course | 12 | 道（みち / michi / street） | 柔道（じゅうどう / juudou / judo）
+64 | 水 | スイ | みず、みず- | water | 4 | 水（みず / mizu / water） | 水曜日（すいようび / suiyoubi / Wednesday）
+65 | 半 | ハン | なか(ば) | half, middle, odd number | 5 | 半（はん / han / half） | 半分（はんぶん / hanbun / half）
+66 | 男 | ダン、ナン | おとこ、お | male | 7 | 男（おとこ / otoko / man） | 男の子（おとこのこ / otokonoko / boy）
+67 | 西 | セイ、サイ、ス | にし | west | 6 | 西（にし / nishi / west） | 西洋（せいよう / seiyou / western countries）
+68 | 電 | デン |  | electricity | 13 | 電気（でんき / denki / electricity） | 電車（でんしゃ / densha / electric train）
+69 | 口 | コウ、ク | くち | mouth | 3 | 口（くち / kuchi / mouth） | 入口（いりぐち / iriguchi / entrance）
+70 | 少 | ショウ | すく(ない)、すこ(し) | few, little | 4 | 少し（すこし / sukoshi / a little） | 少ない（すくない / sukunai / few; little; not much）
+71 | 校 | コウ、キョウ |  | school | 10 | 学校（がっこう / gakkou / school） | 高校（こうこう / koukou / high school）
+72 | 語 | ゴ | かた(る)、かた(らう) | word, speech, language | 14 | 語（ご / go / language） | 英語（えいご / eigo / English language）
+73 | 空 | クウ | そら、あ(く)、あ(ける) | empty, sky, vacant | 8 | 空（そら / sora / sky） | 空く（あく / aku / to become empty）
+74 | 土 | ド、ト | つち | soil, earth, ground | 3 | 土（つち / tsuchi / earth） | 土曜日（どようび / doyoubi / Saturday）
+75 | 木 | ボク、モク | き、こ- | tree, wood | 4 | 木（き / ki / tree） | 木曜日（もくようび / mokuyoubi / Thursday）
+76 | 聞 | ブン、モン | き(く)、き(こえる) | hear, ask, listen | 14 | 聞く（きく / kiku / to hear） | 新聞（しんぶん / shinbun / newspaper）
+77 | 食 | ショク、ジキ | く(う)、く(らう)、た(べる) | eat, food | 9 | 食堂（しょくどう / shokudou / dining hall） | 食べ物（たべもの / tabemono / food）
+78 | 車 | シャ | くるま | car | 7 | 車（くるま / kuruma / car） | 電車（でんしゃ / densha / electric train）
+79 | 何 | カ | なに、なん、なに- | what | 7 | 何（なん / nan / what） | 何か（なにか / nanika / something）
+80 | 南 | ナン、ナ | みなみ | south | 9 | 南（みなみ / minami / south） | 南口（みなみぐち / minamiguchi / south exit）
+81 | 足 | ソク | あし、た(りる)、た(る)、た(す) | leg, foot, be sufficient | 7 | 足（あし / ashi / foot） | 足す（たす / tasu / to add a number）
+82 | 万 | マン、バン | よろず | ten thousand, 10,000 | 3 | 万（まん / man / ten thousand） | 万年筆（まんねんひつ / mannenhitsu / fountain pen）
+83 | 店 | テン | みせ、たな | store, shop | 8 | 店（みせ / mise / shop） | 喫茶店（きっさてん / kissaten / coffee lounge）
+84 | 毎 | マイ | ごと、-ごと(に) | every | 6 | 毎朝（まいあさ / maiasa / every morning） | 毎月（まいげつ / maigetsu / every month）
+85 | 白 | ハク、ビャク | しろ、しら-、しろ(い) | white | 5 | 白（しろ / shiro / white） | 白い（しろい / shiroi / white）
+86 | 古 | コ | ふる(い)、ふる- | old | 5 | 古い（ふるい / furui / old (not used for people)） | 中古（ちゅうこ / chuuko / used）
+87 | 天 | テン | あまつ、あめ、あま- | heavens, sky, imperial | 4 | 天気（てんき / tenki / weather） | 天気予報（てんきよほう / tenkiyohou / weather forecast）
+88 | 買 | バイ | か(う) | buy | 12 | 買う（かう / kau / to buy） | 買い物（かいもの / kaimono / shopping）
+89 | 週 | シュウ |  | week | 11 | 週（しゅう / shuu / week） | 今週（こんしゅう / konshuu / this week）
+90 | 母 | ボ | はは、も | mother | 5 | お母さん（おかあさん / okaasan / (honorable) mother） | 母親（ははおや / hahaoya / mother）
+91 | 火 | カ | ひ、-び、ほ- | fire | 4 | 火（ひ / hi / fire） | 火曜日（かようび / kayoubi / Tuesday）
+92 | 花 | カ、ケ | はな | flower | 7 | 花（はな / hana / flower） | 花瓶（かびん / kabin / a vase）
+93 | 右 | ウ、ユウ | みぎ | right | 5 | 右（みぎ / migi / right side） | 左右（さゆう / sayuu / left and right）
+94 | 読 | ドク、トク、トウ | よ(む)、-よ(み) | read | 14 | 読む（よむ / yomu / to read） | 読書（どくしょ / dokusho / reading）
+95 | 友 | ユウ | とも | friend | 4 | 友（とも / tomo / friend） | 友達（ともだち / tomodachi / friend）
+96 | 左 | サ、シャ | ひだり | left | 5 | 左（ひだり / hidari / left hand side） | 左右（さゆう / sayuu / left and right）
+97 | 休 | キュウ | やす(む)、やす(まる)、やす(める) | rest, day off, retire | 6 | 休み（やすみ / yasumi / rest） | 休む（やすむ / yasumu / to rest）
+98 | 父 | フ | ちち | father | 4 | お父さん（おとうさん / otousan / (honorable) father） | 祖父（そふ / sofu / grandfather）
+99 | 駅 | エキ |  | station | 14 | 駅（えき / eki / station） | 駅前（えきまえ / ekimae / in front of the station）
+100 | 雨 | ウ | あめ、あま-、-さめ | rain | 8 | 雨（あめ / ame / rain） | 梅雨（つゆ / tsuyu / rainy season）
+101 | 飲 | イン、オン | の(む)、-の(み) | drink | 12 | 飲む（のむ / nomu / to drink） | 飲み物（のみもの / nomimono / a drink）
+102 | 魚 | ギョ | うお、さかな、-ざかな | fish | 11 | 魚（さかな / sakana / fish） | 金魚（きんぎょ / kingyo / goldfish）
+103 | 耳 | ジ | みみ | ear | 6 | 耳（みみ / mimi / ear） | 初耳（はつみみ / hatsumimi / first time hearing something）

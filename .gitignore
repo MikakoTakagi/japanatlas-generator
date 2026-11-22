@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets / credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+credentials*
+*secret*
+*token*
+
+# Generated outputs (products are regenerated from source)
+*.pdf
+*.apkg
+*.mp4
+*.png
+!workbook/kanjivg/*.svg
+
+# Large third-party source data (re-download; see README / THIRD_PARTY_LICENSES)
+workbook/sources/jmdict-eng-*.json
+workbook/sources/kanjidic2.xml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

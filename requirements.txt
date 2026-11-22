@@ -1,0 +1,26 @@
+# JapanAtlas product generators — Python 3.12
+# Versions pinned from the production environment
+# (~/workspace/goals/5-etsy-pdf/workbook/.venv, pip freeze 2026-11-23)
+
+# PDF generation (workbooks, import guides)
+reportlab==5.1.0
+# Image rendering (listing images, Pinterest pins, video frames)
+pillow==13.0.0
+# Anki .apkg generation (decks/make_decks.py)
+genanki==0.13.1
+# PDF page rendering / inspection (sample images, listing videos)
+pymupdf==2.1
+# KanjiVG stroke-order SVG path parsing
+svgpathtools==1.8.0
+svgwrite==1.4.3
+# Japanese morphological analysis for vocab example readings (build_vocab_*.py)
+SudachiPy==0.7.0
+sudachidict-core==20261015
+
+# Transitive dependencies of genanki, pinned for reproducibility
+cached-property==2.0.1
+chevron==0.14.0
+frozendict==2.5.1
+PyYAML==6.0.3
+
+# System dependency (not pip): ffmpeg — required by videos/make_listing_video.py

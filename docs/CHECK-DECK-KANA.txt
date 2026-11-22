@@ -1,0 +1,96 @@
+# JapanAtlas かな Ankiデッキ 全カードデータ（92枚）
+# 出典: japanese-kana-flashcards.apkg（Etsy listing 4623105164 の納品ファイル）から直接書き出し
+# 形式: No. | 種別 | 文字 | 読み | ローマ字 | 画数 | 例語（語 / ローマ字 / 英訳）| ノート
+
+1 | Hiragana | あ | あ | a | 3 | あめ（ame / rain）| （なし）
+2 | Hiragana | い | い | i | 2 | いぬ（inu / dog）| （なし）
+3 | Hiragana | う | う | u | 2 | うみ（umi / sea）| （なし）
+4 | Hiragana | え | え | e | 2 | えき（eki / station）| （なし）
+5 | Hiragana | お | お | o | 3 | おかね（okane / money）| （なし）
+6 | Hiragana | か | か | ka | 3 | かぜ（kaze / wind）| （なし）
+7 | Hiragana | き | き | ki | 4 | きのこ（kinoko / mushroom）| （なし）
+8 | Hiragana | く | く | ku | 1 | くも（kumo / cloud）| （なし）
+9 | Hiragana | け | け | ke | 3 | けむり（kemuri / smoke）| （なし）
+10 | Hiragana | こ | こ | ko | 2 | こねこ（koneko / kitten）| （なし）
+11 | Hiragana | さ | さ | sa | 3 | さくら（sakura / cherry blossom）| （なし）
+12 | Hiragana | し | し | shi | 1 | しか（shika / deer）| （なし）
+13 | Hiragana | す | す | su | 2 | すいか（suika / watermelon）| （なし）
+14 | Hiragana | せ | せ | se | 3 | せんせい（sensei / teacher）| （なし）
+15 | Hiragana | そ | そ | so | 1 | そら（sora / sky）| （なし）
+16 | Hiragana | た | た | ta | 4 | たまご（tamago / egg）| （なし）
+17 | Hiragana | ち | ち | chi | 2 | ちず（chizu / map）| （なし）
+18 | Hiragana | つ | つ | tsu | 1 | つき（tsuki / moon）| （なし）
+19 | Hiragana | て | て | te | 1 | てがみ（tegami / letter）| （なし）
+20 | Hiragana | と | と | to | 2 | とり（tori / bird）| （なし）
+21 | Hiragana | な | な | na | 4 | なつ（natsu / summer）| （なし）
+22 | Hiragana | に | に | ni | 3 | にじ（niji / rainbow）| （なし）
+23 | Hiragana | ぬ | ぬ | nu | 2 | ぬの（nuno / cloth）| （なし）
+24 | Hiragana | ね | ね | ne | 2 | ねこ（neko / cat）| （なし）
+25 | Hiragana | の | の | no | 1 | のり（nori / seaweed）| （なし）
+26 | Hiragana | は | は | ha | 3 | はな（hana / flower）| （なし）
+27 | Hiragana | ひ | ひ | hi | 1 | ひる（hiru / midday）| （なし）
+28 | Hiragana | ふ | ふ | fu | 4 | ふね（fune / boat）| （なし）
+29 | Hiragana | へ | へ | he | 1 | へや（heya / room）| （なし）
+30 | Hiragana | ほ | ほ | ho | 4 | ほし（hoshi / star）| （なし）
+31 | Hiragana | ま | ま | ma | 3 | まち（machi / town）| （なし）
+32 | Hiragana | み | み | mi | 2 | みず（mizu / water）| （なし）
+33 | Hiragana | む | む | mu | 3 | むし（mushi / insect）| （なし）
+34 | Hiragana | め | め | me | 2 | めがね（megane / glasses）| （なし）
+35 | Hiragana | も | も | mo | 3 | もも（momo / peach）| （なし）
+36 | Hiragana | や | や | ya | 3 | やま（yama / mountain）| （なし）
+37 | Hiragana | ゆ | ゆ | yu | 2 | ゆき（yuki / snow）| （なし）
+38 | Hiragana | よ | よ | yo | 2 | よる（yoru / night）| （なし）
+39 | Hiragana | ら | ら | ra | 2 | らくだ（rakuda / camel）| （なし）
+40 | Hiragana | り | り | ri | 2 | りんご（ringo / apple）| （なし）
+41 | Hiragana | る | る | ru | 1 | るす（rusu / being away from home）| （なし）
+42 | Hiragana | れ | れ | re | 2 | れいぞうこ（reizouko / refrigerator）| （なし）
+43 | Hiragana | ろ | ろ | ro | 1 | ろうそく（rousoku / candle）| （なし）
+44 | Hiragana | わ | わ | wa | 2 | わに（wani / crocodile）| （なし）
+45 | Hiragana | を | を | wo | 3 | ほんを よむ（hon wo yomu / to read a book）| を is a particle that marks the object of a verb. It is written を but pronounced “o”. It does not start words, so here is a phrase that uses it.
+46 | Hiragana | ん | ん | n | 1 | ほん（hon / book）| ん never starts a word. It appears in the middle or at the end of a word, as in this example.
+47 | Katakana | ア | ア | a | 2 | アイス（aisu / ice cream）| （なし）
+48 | Katakana | イ | イ | i | 2 | インク（inku / ink）| （なし）
+49 | Katakana | ウ | ウ | u | 3 | ウール（uuru / wool）| （なし）
+50 | Katakana | エ | エ | e | 3 | エアコン（eakon / air conditioner）| （なし）
+51 | Katakana | オ | オ | o | 3 | オレンジ（orenji / orange）| （なし）
+52 | Katakana | カ | カ | ka | 2 | カメラ（kamera / camera）| （なし）
+53 | Katakana | キ | キ | ki | 3 | キーボード（kiiboodo / keyboard）| （なし）
+54 | Katakana | ク | ク | ku | 2 | クッキー（kukkii / cookie）| （なし）
+55 | Katakana | ケ | ケ | ke | 3 | ケーキ（keeki / cake）| （なし）
+56 | Katakana | コ | コ | ko | 2 | コーヒー（koohii / coffee）| （なし）
+57 | Katakana | サ | サ | sa | 3 | サッカー（sakkaa / soccer）| （なし）
+58 | Katakana | シ | シ | shi | 3 | シャツ（shatsu / shirt）| （なし）
+59 | Katakana | ス | ス | su | 2 | スプーン（supuun / spoon）| （なし）
+60 | Katakana | セ | セ | se | 2 | セーター（seetaa / sweater）| （なし）
+61 | Katakana | ソ | ソ | so | 2 | ソファ（sofa / sofa）| （なし）
+62 | Katakana | タ | タ | ta | 3 | タクシー（takushii / taxi）| （なし）
+63 | Katakana | チ | チ | chi | 3 | チーズ（chiizu / cheese）| （なし）
+64 | Katakana | ツ | ツ | tsu | 3 | ツナ（tsuna / tuna）| （なし）
+65 | Katakana | テ | テ | te | 3 | テレビ（terebi / TV）| （なし）
+66 | Katakana | ト | ト | to | 2 | トマト（tomato / tomato）| （なし）
+67 | Katakana | ナ | ナ | na | 2 | ナイフ（naifu / knife）| （なし）
+68 | Katakana | ニ | ニ | ni | 2 | ニュース（nyuusu / news）| （なし）
+69 | Katakana | ヌ | ヌ | nu | 2 | ヌードル（nuudoru / noodles）| （なし）
+70 | Katakana | ネ | ネ | ne | 4 | ネクタイ（nekutai / necktie）| （なし）
+71 | Katakana | ノ | ノ | no | 1 | ノート（nooto / notebook）| （なし）
+72 | Katakana | ハ | ハ | ha | 2 | ハンバーガー（hanbaagaa / hamburger）| （なし）
+73 | Katakana | ヒ | ヒ | hi | 2 | ヒーター（hiitaa / heater）| （なし）
+74 | Katakana | フ | フ | fu | 1 | フォーク（fooku / fork）| （なし）
+75 | Katakana | ヘ | ヘ | he | 1 | ヘルメット（herumetto / helmet）| （なし）
+76 | Katakana | ホ | ホ | ho | 4 | ホテル（hoteru / hotel）| （なし）
+77 | Katakana | マ | マ | ma | 2 | マスク（masuku / mask）| （なし）
+78 | Katakana | ミ | ミ | mi | 3 | ミルク（miruku / milk）| （なし）
+79 | Katakana | ム | ム | mu | 2 | ムービー（muubii / movie）| （なし）
+80 | Katakana | メ | メ | me | 2 | メロン（meron / melon）| （なし）
+81 | Katakana | モ | モ | mo | 3 | モニター（monitaa / monitor）| （なし）
+82 | Katakana | ヤ | ヤ | ya | 2 | ヤカン（yakan / kettle）| （なし）
+83 | Katakana | ユ | ユ | yu | 2 | ユニフォーム（yunifoomu / uniform）| （なし）
+84 | Katakana | ヨ | ヨ | yo | 3 | ヨーグルト（yooguruto / yogurt）| （なし）
+85 | Katakana | ラ | ラ | ra | 2 | ラジオ（rajio / radio）| （なし）
+86 | Katakana | リ | リ | ri | 2 | リモコン（rimokon / remote control）| （なし）
+87 | Katakana | ル | ル | ru | 2 | ルール（ruuru / rule）| （なし）
+88 | Katakana | レ | レ | re | 1 | レモン（remon / lemon）| （なし）
+89 | Katakana | ロ | ロ | ro | 3 | ロボット（robotto / robot）| （なし）
+90 | Katakana | ワ | ワ | wa | 2 | ワイン（wain / wine）| （なし）
+91 | Katakana | ヲ | ヲ | wo | 3 | テレビヲ ミル（terebi wo miru / to watch TV）| ヲ is the katakana form of the object particle, but it is almost never used in modern Japanese. The example is for explanation only - normally you would write テレビを見る with the hiragana を.
+92 | Katakana | ン | ン | n | 2 | パン（pan / bread）| ン never starts a word. It appears in the middle or at the end of a word, as in this example.
